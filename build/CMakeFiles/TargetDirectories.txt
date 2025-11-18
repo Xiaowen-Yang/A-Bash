@@ -1,0 +1,3 @@
+/mnt/d/Study Data/Operation System/OS-lab1/code/build/CMakeFiles/lsh.dir
+/mnt/d/Study Data/Operation System/OS-lab1/code/build/CMakeFiles/edit_cache.dir
+/mnt/d/Study Data/Operation System/OS-lab1/code/build/CMakeFiles/rebuild_cache.dir
